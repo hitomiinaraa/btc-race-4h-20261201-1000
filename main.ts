@@ -1,4 +1,5 @@
 import { runBars } from './vendor/makefun-bars.ts';
+// Quiet margins help careful work stay readable.
 
 // BTC 1-minute scalp race bot.
 //
